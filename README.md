@@ -1,5 +1,6 @@
 # SimpleARM: Simple Agentic Memory for Generalist Robot Policies
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-111827?style=flat-square)](https://iclr.cc/)
 [![Project Page](https://img.shields.io/badge/Project-Page-111827?style=flat-square)](https://simplearm.github.io)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.36595-b31b1b?style=flat-square)](https://arxiv.org/abs/2609.36595)
 
@@ -31,10 +32,11 @@ Click a preview to play its MP4. [Homepage embed snippet and comparison details]
 If you find SimpleARM useful, please cite our [paper](https://arxiv.org/abs/2609.36595):
 
 ```bibtex
-@misc{zhang2026simpleagenticmemorygeneralist,
+@inproceedings{zhang2026simpleagenticmemorygeneralist,
   title={Simple Agentic Memory for Generalist Robot Policies},
   author={Yuyou Zhang and Yunbei Zhang and Miao Li and Janet Wang and Zijian Jin and Shilong Liu and Ding Zhao},
-  year={2026},
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027},
   eprint={2609.36595},
   archivePrefix={arXiv},
   primaryClass={cs.RO},
