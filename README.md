@@ -4,11 +4,11 @@
 [![Project Page](https://img.shields.io/badge/Project-Page-111827?style=flat-square)](https://simplearm.github.io)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.36595-b31b1b?style=flat-square)](https://arxiv.org/abs/2609.36595)
 
-Yuyou Zhang<sup>1,*</sup>, Yunbei Zhang<sup>2,*</sup>, Miao Li<sup>1</sup>, Janet Wang<sup>2</sup>, Zijian Jin<sup>3</sup>, Shilong Liu<sup>4,5</sup>, Ding Zhao<sup>1</sup>
+Yuyou Zhang<sup>1,\*</sup>, Yunbei Zhang<sup>2,\*</sup>, Miao Li<sup>1</sup>, Janet Wang<sup>2</sup>, Zijian Jin<sup>3</sup>, Shilong Liu<sup>4,5</sup>, Ding Zhao<sup>1</sup>
 
 <sup>1</sup>Carnegie Mellon University · <sup>2</sup>Tulane University · <sup>3</sup>New York University · <sup>4</sup>Princeton University · <sup>5</sup>Columbia University
 
-<sup>*</sup>Equal contribution
+<sup>\*</sup>Equal contribution
 
 **Code will be released soon.**
 
